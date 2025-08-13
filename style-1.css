@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+    line-height:1.6;
+}
+.header{ 
+display: flex; 
+justify-content: space-between; 
+align-items: center; 
+padding: 20px; 
+background-color: #1e0129; 
+color: white; 
+
+}
+.nav a { 
+margin: 0 10px; 
+color: white; 
+text-decoration: none; 
+}
+.main { 
+display: flex; 
+justify-content: space-around; 
+align-items: flex-start; 
+padding: 20px; 
+background-color: #bbcbcc; 
+}
+.section { 
+flex: 1; 
+margin: 10px; 
+padding: 20px; 
+background-color: #fff; 
+border: 1px solid #ddd; 
+border-radius: 5px; 
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+} 
